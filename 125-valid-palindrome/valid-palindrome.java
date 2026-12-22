@@ -1,8 +1,9 @@
 class Solution {
     public boolean isPalindrome(String s) {
         int n=s.length();
-        int l=0,r=n-1;
-        while(l<r){    //s=noon
+        int l=0;
+        int r=n-1;
+        while(l<r){
             while(l<r && !Character.isLetterOrDigit(s.charAt(l))){
                 l++;
             }
